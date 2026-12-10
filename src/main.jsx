@@ -1,6 +1,301 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-:root{font-family:'DM Sans',sans-serif;color:#172b25;background:#f6f8f6;font-synthesis:none;text-rendering:optimizeLegibility;--green:#174b3b;--green2:#24634e;--ink:#172b25;--muted:#75827c;--line:#e4eae6;--pale:#edf4ef}
-*{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit}button{cursor:pointer}.app-shell{min-height:100vh}.sidebar{width:250px;background:#102c25;color:#eaf2ed;position:fixed;inset:0 auto 0 0;display:flex;flex-direction:column;padding:26px 17px 16px;z-index:20}.brand{display:flex;align-items:center;gap:11px;padding:0 10px 42px}.brand-mark{width:39px;height:39px;border-radius:12px;background:#d6e7d9;color:#174b3b;display:grid;place-items:center}.brand strong{font:800 15px Manrope;letter-spacing:1.6px;display:block}.brand span{font-size:10px;letter-spacing:3px;color:#a9c0b4}.workspace-label{font-size:10px;letter-spacing:1.5px;color:#8ba69a;padding:0 13px 12px}.sidebar nav{display:grid;gap:5px}.nav-item{border:0;background:transparent;color:#b7c9c0;display:flex;align-items:center;gap:13px;padding:12px 13px;border-radius:9px;text-align:left;font-size:13px}.nav-item:hover,.nav-item.active{background:#244b3d;color:#fff}.nav-item.active{box-shadow:inset 3px 0 #b6d4bd}.nav-count{margin-left:auto;background:#d8e8dc;color:#173c30;border-radius:20px;padding:2px 7px;font-size:10px}.sidebar-bottom{margin-top:auto}.secure-card{border:1px solid #34564a;background:#183a30;border-radius:12px;padding:15px;margin:0 3px 20px}.secure-icon{width:31px;height:31px;border-radius:9px;background:#315849;display:grid;place-items:center;margin-bottom:12px}.secure-card strong{font:700 12px Manrope}.secure-card p{font-size:11px;line-height:1.6;color:#b4c7bd;margin:7px 0 0}.profile{border-top:1px solid #345348;padding:17px 5px 0;display:flex;align-items:center;gap:10px}.avatar{width:35px;height:35px;border-radius:50%;background:#d6e5d9;color:#204838;display:grid;place-items:center;font-size:11px;font-weight:700}.profile strong{font-size:11px;display:block}.profile span{font-size:10px;color:#a7bdb2}.profile>svg{margin-left:auto;color:#9cb2a6}.main{margin-left:250px;min-height:100vh}.topbar{height:70px;border-bottom:1px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 42px;position:sticky;top:0;z-index:10}.crumb{display:flex;align-items:center;gap:9px;font-size:12px;color:#89958f}.crumb strong{color:#243b31;font-weight:600}.top-actions{display:flex;align-items:center;gap:19px}.demo-tag{font-size:9px;font-weight:700;letter-spacing:1px;color:#8b7650;background:#f8f3e8;padding:7px 9px;border-radius:20px}.demo-tag span{display:inline-block;width:6px;height:6px;border-radius:50%;background:#c69c4e;margin-right:5px}.icon-btn{position:relative;border:0;background:transparent;color:#607168;padding:6px;display:grid;place-items:center;border-radius:7px}.icon-btn:hover{background:#edf3ef}.notification-dot{position:absolute;right:4px;top:4px;width:6px;height:6px;border-radius:50%;background:#d16b55}.avatar.small{width:31px;height:31px}.content{max-width:1320px;margin:0 auto;padding:38px 42px 70px}.page-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:28px}.eyebrow{font-size:10px;font-weight:700;letter-spacing:1.6px;color:#779084;margin-bottom:10px}.page-heading h1{font:800 30px Manrope;letter-spacing:-1.1px;margin:0;color:#19372c}.page-heading p{font-size:13px;color:#7b8982;margin:8px 0 0;line-height:1.5}.btn{border:1px solid transparent;border-radius:8px;padding:10px 15px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:12px;font-weight:700;transition:.15s}.btn.primary{background:var(--green);color:white}.btn.primary:hover{background:#23634d}.btn.primary:disabled{opacity:.45;cursor:not-allowed}.btn.secondary{background:white;border-color:#dce5df;color:#3e554a}.btn.light{background:#e6f0e8;color:#173e30;margin-top:18px}.btn.danger{background:#fff3f0;border-color:#f0d2cb;color:#a44939}.full{width:100%}.welcome-banner{min-height:270px;border-radius:16px;background:linear-gradient(110deg,#143d31,#205a45);color:#fff;display:flex;overflow:hidden;position:relative;padding:34px 38px;margin-bottom:21px}.welcome-copy{max-width:510px;position:relative;z-index:2}.banner-kicker{font-size:9px;letter-spacing:1.5px;color:#c2d8c9;display:flex;align-items:center;gap:7px;font-weight:700}.welcome-copy h2{font:800 32px/1.18 Manrope;letter-spacing:-1.1px;margin:15px 0 10px}.welcome-copy h2 em{font-style:normal;color:#c3ddc9}.welcome-copy p{font-size:12px;line-height:1.7;color:#d0dfd6;max-width:460px;margin:0}.banner-art{position:absolute;right:7%;top:0;width:360px;height:100%;display:grid;place-items:center}.orbit{position:absolute;border:1px solid #ffffff20;border-radius:50%;width:250px;height:250px}.orbit-two{width:310px;height:310px}.art-shield{width:145px;height:145px;border-radius:42px;background:linear-gradient(145deg,#dcecdf,#a7c8b0);color:#1c513d;display:grid;place-items:center;transform:rotate(-8deg);box-shadow:0 20px 55px #071d174d}.art-chip{position:absolute;background:#fff;color:#28473a;padding:10px 13px;border-radius:9px;display:flex;align-items:center;gap:8px;font-size:10px;font-weight:700;box-shadow:0 10px 30px #071d1730}.chip-a{top:45px;right:0}.chip-b{bottom:38px;left:0}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:35px}.stat-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:17px 18px}.stat-top{display:flex;justify-content:space-between;align-items:center}.stat-icon{width:32px;height:32px;background:#edf4ef;color:#37634e;border-radius:9px;display:grid;place-items:center}.stat-note{font-size:9px;color:#9aa69f}.stat-value{font:800 27px Manrope;display:block;margin:13px 0 1px}.stat-label{font-size:11px;color:#75837b}.section-row{display:flex;justify-content:space-between;align-items:center;margin:30px 0 14px}.section-row h2{font:700 16px Manrope;margin:0;color:#1c3a2f}.section-row p{font-size:11px;color:#8a9690;margin:5px 0 0}.text-btn{border:0;background:transparent;color:#32654d;font-weight:700;font-size:11px;display:flex;align-items:center;gap:5px}.work-list,.panel{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}.work-row{display:flex;align-items:center;gap:14px;padding:13px 17px;border-bottom:1px solid #eef1ef}.work-row:last-child{border-bottom:0}.work-type{width:39px;height:39px;background:#edf4ef;border-radius:10px;display:grid;place-items:center;color:#38664f;flex:none}.work-main{flex:1;min-width:0}.work-main strong,.table-work strong{font-size:12px;display:block;color:#2a4036}.work-main span,.table-work span{font-size:10px;color:#8a9690;display:block;margin-top:4px}.status{font-size:9px;font-weight:700;color:#477357;background:#edf5ef;border-radius:20px;padding:6px 9px;white-space:nowrap}.work-date{font-size:10px;color:#8a9690;min-width:83px;text-align:right}.muted{color:#a4afa9}.notice{margin-top:22px;background:#fbf8ef;border:1px solid #eee5cd;color:#786a45;border-radius:10px;padding:14px 16px;display:flex;align-items:flex-start;gap:11px}.notice>svg{flex:none;margin-top:1px}.notice strong{font-size:11px}.notice p{font-size:10px;line-height:1.6;margin:4px 0 0;color:#847956}.empty{background:#fff;border:1px dashed #d7e1da;border-radius:12px;padding:42px 20px;text-align:center}.empty-icon{width:48px;height:48px;border-radius:14px;background:#edf4ef;color:#38664f;display:grid;place-items:center;margin:0 auto 13px}.empty h3{font:700 15px Manrope;margin:0}.empty p{font-size:11px;color:#849189;margin:7px auto 17px;max-width:330px;line-height:1.6}.toolbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.search-box{height:39px;width:min(390px,100%);border:1px solid #dfe7e1;background:#fff;border-radius:8px;display:flex;align-items:center;gap:9px;padding:0 12px;color:#8a9890}.search-box input{border:0;outline:0;width:100%;font-size:11px}.filter-label{display:flex;align-items:center;gap:7px;font-size:11px;color:#718078}.table-head,.table-row{display:grid;grid-template-columns:2.2fr 1.3fr 1fr 1fr 30px;align-items:center;gap:12px;padding:12px 17px}.table-head{font-size:9px;letter-spacing:1px;color:#9aa59f;background:#fafcfb;border-bottom:1px solid var(--line)}.table-row{font-size:10px;color:#68776f;border-bottom:1px solid #eef1ef}.table-row:last-child{border-bottom:0}.table-work{display:flex;align-items:center;gap:10px}.work-type.mini{width:32px;height:32px}.mono{font-family:monospace;font-size:10px}.form-layout{background:#fff;border:1px solid var(--line);border-radius:12px;padding:25px 27px}.form-section{padding:0 0 25px;margin-bottom:24px;border-bottom:1px solid #edf1ee}.form-section:last-of-type{border-bottom:0;margin-bottom:0}.form-section-title{display:flex;gap:12px;align-items:flex-start;margin-bottom:20px}.form-section-title>span{width:29px;height:29px;border-radius:8px;background:#edf4ef;color:#3b6b52;display:grid;place-items:center;font-size:10px;font-weight:700}.form-section-title h3{font:700 14px Manrope;margin:0}.form-section-title p{font-size:10px;color:#8a9690;margin:5px 0 0}.field{display:grid;gap:7px;margin-bottom:15px}.field label{font-size:10px;font-weight:700;color:#53665b}.field label b{color:#c56c53}.field input,.field select,.field textarea{width:100%;border:1px solid #dfe7e1;border-radius:7px;padding:10px 11px;font-size:11px;color:#263d32;background:#fff;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:#79a18a;box-shadow:0 0 0 3px #eaf2ec}.field textarea{resize:vertical}.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.upload-zone{border:1px dashed #b9cbbf;background:#f8fbf8;border-radius:10px;min-height:130px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;color:#477057;cursor:pointer}.upload-zone input{display:none}.upload-zone strong{font-size:11px;color:#3b5145}.upload-zone span,.upload-zone small{font-size:9px;color:#8b9990}.hash-box{display:flex;align-items:flex-start;gap:10px;background:#f2f7f3;border-radius:8px;padding:12px;margin-top:10px;color:#3e6a50}.hash-box strong{font-size:10px;display:block;margin-bottom:5px}.hash-box code{font-size:9px;word-break:break-all;color:#61756a}.contributor-card{border:1px solid #e5ebe6;border-radius:9px;padding:13px;margin-bottom:10px}.contributor-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.contributor-top strong{font-size:11px}.remove-btn{border:0;background:transparent;color:#b65b4d;font-size:10px}.contributor-fields{grid-template-columns:1.3fr 1.2fr .7fr 1.2fr;gap:0 10px}.contributor-fields .field{margin-bottom:0}.add-contributor{border:0;background:transparent;color:#37694e;font-size:10px;font-weight:700;display:flex;align-items:center;gap:6px;padding:8px 0}.share-total{display:flex;justify-content:space-between;padding:12px 13px;border-radius:8px;font-size:10px;margin-top:10px}.share-total strong{display:flex;align-items:center;gap:6px}.share-total.valid{background:#edf6ef;color:#3b704c}.share-total.invalid{background:#fbf3e9;color:#9b7040}.helper-note{display:flex;gap:8px;align-items:flex-start;color:#78877e;background:#f7f9f7;border-radius:8px;padding:11px;font-size:9px;line-height:1.6;margin-top:13px}.helper-note svg{flex:none}.form-footer{display:flex;justify-content:space-between;align-items:center;gap:15px;padding-top:18px;border-top:1px solid #edf1ee}.form-footer>span{font-size:9px;color:#89958e;max-width:350px;line-height:1.5}.form-footer>div{display:flex;gap:8px}.form-error{background:#fff1ee;color:#a94c3c;padding:10px;border-radius:7px;font-size:10px;display:flex;gap:7px;margin:10px 0}.modal-backdrop{position:fixed;inset:0;background:#0b201ab8;z-index:40;display:flex;align-items:center;justify-content:center;padding:20px}.modal{width:min(700px,100%);max-height:90vh;overflow:auto;background:#f7f9f7;border-radius:14px;padding:22px}.modal.large{width:min(820px,100%)}.modal-head{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:18px}.modal-head h2{font:800 21px Manrope;margin:0}.modal .form-layout{padding:20px}.guardian-banner{display:flex;align-items:center;gap:19px;padding:22px;background:#153f32;color:#fff;border-radius:13px;margin-bottom:17px}.guardian-symbol{width:57px;height:57px;border-radius:15px;background:#d7e8da;color:#1d543e;display:grid;place-items:center;flex:none}.guardian-banner h2{font:700 18px Manrope;margin:6px 0}.guardian-banner p{font-size:10px;color:#c4d7cc;line-height:1.6;margin:0;max-width:610px}.integration-status{margin-left:auto;background:#345b49;color:#d4e5d8;padding:7px 9px;border-radius:20px;font-size:9px;white-space:nowrap}.integration-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:22px}.integration-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;align-items:center;gap:9px;min-width:0}.platform-icon{width:30px;height:30px;border-radius:8px;background:#f0f4f1;color:#4a6d58;display:grid;place-items:center;flex:none}.platform-icon svg{width:16px}.integration-card strong{font-size:10px;display:block}.integration-card span{font-size:8px;color:#8b9890;display:block;margin-top:4px}.pending-pill{font-size:8px;color:#8d7647;background:#f7f2e7;padding:5px 7px;border-radius:15px;white-space:nowrap;margin-left:auto}.guardian-columns{display:grid;grid-template-columns:1fr 1fr;gap:15px}.form-panel,.guardian-info{padding:19px}.panel-title{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:17px;color:#477057}.panel-title h3{font:700 13px Manrope;color:#233d30;margin:0}.panel-title p{font-size:9px;color:#8a9690;margin:5px 0 0}.form-panel .field{margin-bottom:12px}.step-row{display:flex;gap:12px;margin:17px 0}.step-row>span{width:25px;height:25px;background:#edf4ef;color:#477057;border-radius:7px;display:grid;place-items:center;font-size:9px;font-weight:700;flex:none}.step-row strong{font-size:10px}.step-row p{font-size:9px;color:#839087;line-height:1.5;margin:4px 0 0}.alert-row{display:flex;align-items:center;gap:12px;padding:13px 16px;border-bottom:1px solid #edf1ee}.alert-row:last-child{border-bottom:0}.alert-icon{width:34px;height:34px;border-radius:9px;background:#f0f4f1;color:#50745d;display:grid;place-items:center}.alert-main{flex:1;min-width:0}.alert-main strong{font-size:10px;display:block}.alert-main a{display:block;font-size:9px;color:#487257;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin:4px 0}.alert-main span{font-size:8px;color:#929e97}.document-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.document-card{border:1px solid var(--line);background:#fff;border-radius:11px;overflow:hidden}.doc-preview{height:180px;background:#f3f6f3;margin:12px;border:1px solid #dfe7e1;position:relative;padding:17px}.doc-logo{display:flex;align-items:center;gap:8px;color:#315e48;font-size:10px;letter-spacing:.8px;border-bottom:2px solid #315e48;padding-bottom:12px}.doc-lines{display:grid;gap:9px;margin-top:18px}.doc-lines i{height:5px;background:#dce5de;border-radius:5px;width:90%}.doc-lines i:nth-child(2){width:65%}.doc-lines i:nth-child(3){width:80%}.doc-lines i:nth-child(4){width:55%}.doc-stamp{position:absolute;right:17px;bottom:17px;border:1px solid #8cae98;color:#5b8668;padding:5px 9px;font-size:9px;letter-spacing:2px;transform:rotate(-8deg)}.doc-info{padding:0 14px 14px}.doc-info>strong{font-size:12px;display:block}.doc-info>span{font:9px monospace;color:#819087;display:block;margin-top:4px}.doc-info p{font-size:9px;color:#8b9790;margin:9px 0 12px}.settings-list{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}.settings-item{display:flex;align-items:center;gap:13px;padding:17px;border-bottom:1px solid #edf1ee}.settings-item:last-child{border:0}.settings-icon{width:35px;height:35px;border-radius:9px;background:#edf4ef;color:#477057;display:grid;place-items:center}.settings-icon svg{width:17px}.settings-item>div:nth-child(2){flex:1}.settings-item strong{font-size:11px}.settings-item p{font-size:9px;color:#89958e;margin:4px 0 0}.toast{position:fixed;bottom:25px;right:25px;background:#173f32;color:#fff;border-radius:9px;padding:13px 17px;display:flex;align-items:center;gap:9px;font-size:11px;box-shadow:0 10px 35px #102c2530;z-index:60}.mobile-menu,.mobile-close{display:none}
-@media(max-width:1100px){.content{padding:30px 25px}.topbar{padding:0 25px}.integration-grid{grid-template-columns:repeat(3,1fr)}.contributor-fields{grid-template-columns:1fr 1fr}.banner-art{right:1%;opacity:.8}}
-@media(max-width:760px){.sidebar{transform:translateX(-100%);transition:transform .2s}.sidebar.open{transform:translateX(0)}.mobile-menu,.mobile-close{display:grid}.mobile-close{margin-left:auto;color:#fff}.brand{padding-bottom:30px}.main{margin-left:0}.topbar{height:60px;padding:0 15px}.content{padding:25px 15px 50px}.crumb{font-size:10px}.top-actions{gap:10px}.demo-tag{font-size:8px}.page-heading{align-items:flex-start;flex-direction:column}.page-heading h1{font-size:26px}.welcome-banner{padding:25px 22px;min-height:300px}.welcome-copy{max-width:100%}.welcome-copy h2{font-size:28px}.banner-art{opacity:.14;right:-70px}.stats-grid{grid-template-columns:1fr 1fr;gap:9px}.stat-card{padding:13px}.stat-note{font-size:8px}.work-row{gap:9px;padding:12px}.work-date{display:none}.table-head{display:none}.table-row{grid-template-columns:1fr auto;gap:8px}.table-row>span:nth-child(2),.table-row>span:nth-child(4){display:none}.table-row>button{grid-column:2;grid-row:1}.field-grid{grid-template-columns:1fr}.contributor-fields{grid-template-columns:1fr 1fr}.form-layout{padding:17px}.form-footer{align-items:flex-start;flex-direction:column}.form-footer>div{width:100%}.form-footer .btn{flex:1}.guardian-banner{align-items:flex-start;flex-wrap:wrap}.integration-status{margin-left:76px}.integration-grid{grid-template-columns:1fr 1fr}.guardian-columns{grid-template-columns:1fr}.document-grid{grid-template-columns:1fr 1fr}.modal-backdrop{padding:8px}.modal{max-height:96vh;padding:14px}.settings-item{flex-wrap:wrap}.settings-item .pending-pill,.settings-item .btn{margin-left:48px}.toast{left:15px;right:15px;bottom:15px}.toolbar{gap:10px}.filter-label{font-size:9px}}
-@media(max-width:430px){.document-grid{grid-template-columns:1fr}.integration-grid{grid-template-columns:1fr 1fr}.contributor-fields{grid-template-columns:1fr}.top-actions .demo-tag{display:none}}
+import React, { useEffect, useMemo, useState } from "react";
+import { createRoot } from "react-dom/client";
+import {
+  Activity, AlertTriangle, ArrowDownToLine, ArrowUpRight, Bell, BookOpen,
+  Check, ChevronDown, ChevronRight, CircleHelp, ClipboardList, CloudUpload,
+  FileCheck2, FileText, Fingerprint, FolderLock, Globe2, Home, Image,
+  LayoutDashboard, Link2, LockKeyhole, Menu, Music2, Plus, Search,
+  Settings, Shield, ShieldCheck, SlidersHorizontal, Users, Video, X
+} from "lucide-react";
+import "./style.css";
+
+const CATEGORIES = [
+  "Music / Audio", "Film / Video", "Photography", "Art / Illustration",
+  "Graphic Design", "Literary Work / Writing", "Software / Source Code",
+  "Website / Digital Product", "Traditional Knowledge / Cultural Expression",
+  "Other"
+];
+const ROLES = [
+  "Author", "Songwriter", "Composer", "Lyricist", "Vocalist", "Featured Artist",
+  "Music Producer", "Beat Producer", "Recording Engineer", "Mixing Engineer",
+  "Mastering Engineer", "Instrumentalist", "Arranger", "Music Director",
+  "Film Director", "Producer", "Executive Producer", "Screenwriter",
+  "Cinematographer", "Camera Operator", "Video Editor", "Colourist",
+  "Animator", "Photographer", "Illustrator", "Graphic Designer",
+  "Art Director", "Creative Director", "Publisher", "Translator",
+  "Researcher", "Developer", "Programmer", "UI/UX Designer",
+  "3D Artist", "Sound Designer", "Voice Actor", "Performer",
+  "Choreographer", "Costume Designer", "Set Designer", "Other"
+];
+const NAV = [
+  ["Overview", LayoutDashboard], ["My Works", FolderLock], ["Add a Work", Plus],
+  ["IP Guardian", ShieldCheck], ["Documents", FileText], ["Settings", Settings]
+];
+const STORE = "ipvault_bhutan_v1";
+
+function readStore() {
+  try { return JSON.parse(localStorage.getItem(STORE)) || { works: [], alerts: [] }; }
+  catch { return { works: [], alerts: [] }; }
+}
+function saveStore(data) { localStorage.setItem(STORE, JSON.stringify(data)); }
+function makeId() { return "IPV-" + new Date().getFullYear() + "-" + Math.random().toString(36).slice(2, 8).toUpperCase(); }
+function formatDate(value) {
+  if (!value) return "—";
+  return new Date(value).toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric" });
+}
+async function sha256(file) {
+  if (!window.crypto?.subtle) return "SHA-256 unavailable in this browser context";
+  const buffer = await file.arrayBuffer();
+  const digest = await crypto.subtle.digest("SHA-256", buffer);
+  return [...new Uint8Array(digest)].map(b => b.toString(16).padStart(2, "0")).join("");
+}
+function Icon({ icon: I, size = 18 }) { return <I size={size} strokeWidth={1.8} />; }
+
+function App() {
+  const [data, setData] = useState(readStore);
+  const [page, setPage] = useState("Overview");
+  const [mobileNav, setMobileNav] = useState(false);
+  const [query, setQuery] = useState("");
+  const [showAdd, setShowAdd] = useState(false);
+  const [toast, setToast] = useState("");
+
+  useEffect(() => saveStore(data), [data]);
+  useEffect(() => {
+    if (!toast) return;
+    const t = setTimeout(() => setToast(""), 3200);
+    return () => clearTimeout(t);
+  }, [toast]);
+
+  const works = data.works || [];
+  const alerts = data.alerts || [];
+  const filtered = works.filter(w => (w.title + " " + w.category + " " + w.reference).toLowerCase().includes(query.toLowerCase()));
+
+  function addWork(work) {
+    setData(old => ({ ...old, works: [work, ...old.works] }));
+    setShowAdd(false);
+    setPage("My Works");
+    setToast("Your work has been saved in this browser.");
+  }
+  function addAlert(alert) {
+    setData(old => ({ ...old, alerts: [alert, ...old.alerts] }));
+    setToast("Link added for review. This does not mean a match was detected.");
+  }
+  function updateWork(id, patch) {
+    setData(old => ({ ...old, works: old.works.map(w => w.id === id ? { ...w, ...patch } : w) }));
+  }
+  function removeAll() {
+    if (!confirm("Delete all locally saved demo data from this browser? This cannot be undone.")) return;
+    setData({ works: [], alerts: [] });
+    setToast("Local demo data cleared.");
+  }
+
+  return (
+    <div className="app-shell">
+      <aside className={`sidebar ${mobileNav ? "open" : ""}`}>
+        <div className="brand">
+          <div className="brand-mark"><Shield size={22} /></div>
+          <div><strong>IP VAULT</strong><span>BHUTAN</span></div>
+          <button className="icon-btn mobile-close" onClick={() => setMobileNav(false)}><X size={18}/></button>
+        </div>
+        <div className="workspace-label">WORKSPACE</div>
+        <nav>
+          {NAV.map(([label, I]) => (
+            <button key={label} className={`nav-item ${page === label ? "active" : ""}`}
+              onClick={() => { setPage(label); setMobileNav(false); setShowAdd(false); }}>
+              <Icon icon={I}/><span>{label}</span>{label === "IP Guardian" && alerts.length > 0 && <b className="nav-count">{alerts.length}</b>}
+            </button>
+          ))}
+        </nav>
+        <div className="sidebar-bottom">
+          <div className="secure-card">
+            <div className="secure-icon"><LockKeyhole size={17}/></div>
+            <strong>Your creative work matters.</strong>
+            <p>Keep your records organised and your rights information accessible.</p>
+          </div>
+          <div className="profile">
+            <div className="avatar">ND</div>
+            <div><strong>Creator Account</strong><span>Demo workspace</span></div>
+            <ChevronDown size={16}/>
+          </div>
+        </div>
+      </aside>
+
+      <main className="main">
+        <header className="topbar">
+          <button className="icon-btn mobile-menu" onClick={() => setMobileNav(true)}><Menu/></button>
+          <div className="crumb">Workspace <ChevronRight size={14}/> <strong>{page}</strong></div>
+          <div className="top-actions">
+            <span className="demo-tag"><span/> DEMO MODE</span>
+            <button className="icon-btn" title="Notifications" onClick={() => setPage("IP Guardian")}><Bell size={18}/>{alerts.length > 0 && <i className="notification-dot"/>}</button>
+            <div className="avatar small">ND</div>
+          </div>
+        </header>
+
+        <div className="content">
+          {page === "Overview" && <Overview works={works} alerts={alerts} onAdd={() => setShowAdd(true)} onNavigate={setPage}/>}
+          {page === "My Works" && <Works works={filtered} query={query} setQuery={setQuery} onAdd={() => setShowAdd(true)} onUpdate={updateWork}/>}
+          {page === "Add a Work" && <AddWork onSave={addWork} onCancel={() => setPage("My Works")}/>}
+          {page === "IP Guardian" && <Guardian works={works} alerts={alerts} onAddAlert={addAlert}/>}
+          {page === "Documents" && <Documents works={works}/>}
+          {page === "Settings" && <SettingsPage onClear={removeAll}/>}
+        </div>
+      </main>
+
+      {showAdd && <AddWorkModal onSave={addWork} onClose={() => setShowAdd(false)}/>}
+      {toast && <div className="toast"><Check size={17}/>{toast}</div>}
+    </div>
+  );
+}
+
+function PageHeading({ eyebrow, title, description, action }) {
+  return <div className="page-heading"><div><div className="eyebrow">{eyebrow}</div><h1>{title}</h1><p>{description}</p></div>{action}</div>;
+}
+function Overview({ works, alerts, onAdd, onNavigate }) {
+  const recent = works.slice(0, 4);
+  return <>
+    <PageHeading eyebrow="YOUR CREATOR WORKSPACE" title="Good to see you." description="Manage your creative works, ownership records and monitoring activity."
+      action={<button className="btn primary" onClick={onAdd}><Plus size={17}/> Add a work</button>}/>
+    <div className="welcome-banner">
+      <div className="welcome-copy"><div className="banner-kicker"><ShieldCheck size={15}/> YOUR CREATIVE WORK, IN ONE PLACE</div>
+        <h2>Protect your work.<br/><em>Keep your story yours.</em></h2>
+        <p>Register your creative works, keep contributor details together and review potential uses across supported platforms.</p>
+        <button className="btn light" onClick={onAdd}>Register your first work <ArrowUpRight size={16}/></button>
+      </div>
+      <div className="banner-art"><div className="orbit orbit-one"/><div className="orbit orbit-two"/><div className="art-shield"><ShieldCheck size={76}/></div><div className="art-chip chip-a"><Fingerprint size={17}/> Digital fingerprint</div><div className="art-chip chip-b"><FileCheck2 size={17}/> Ownership record</div></div>
+    </div>
+    <div className="stats-grid">
+      <Stat icon={FolderLock} label="Registered works" value={works.length} note="Saved in this browser"/>
+      <Stat icon={Users} label="Contributors" value={works.reduce((n,w)=>n+(w.contributors?.length||0),0)} note="Across your works"/>
+      <Stat icon={ShieldCheck} label="Guardian cases" value={alerts.length} note="Submitted for review"/>
+      <Stat icon={FileCheck2} label="Documents" value={works.length} note="Records available"/>
+    </div>
+    <div className="section-row"><div><h2>Recently added works</h2><p>Your latest registration records.</p></div><button className="text-btn" onClick={()=>onNavigate("My Works")}>View all <ArrowUpRight size={15}/></button></div>
+    {recent.length ? <div className="work-list">{recent.map(w=><WorkRow key={w.id} work={w}/>)}</div> : <Empty icon={Music2} title="Your vault is waiting" text="Add your first song, photograph, film, design or other creative work." action={<button className="btn primary" onClick={onAdd}><Plus size={16}/> Add a work</button>}/>}
+    <div className="notice"><AlertTriangle size={18}/><div><strong>Important</strong><p>IP Vault demo records are not official government registrations or legal certificates. Platform monitoring is not connected in this starter version.</p></div></div>
+  </>;
+}
+function Stat({icon,label,value,note}) { return <div className="stat-card"><div className="stat-top"><span className="stat-icon"><Icon icon={icon}/></span><span className="stat-note">{note}</span></div><strong className="stat-value">{value}</strong><span className="stat-label">{label}</span></div>; }
+function WorkRow({work}) {
+  const I = work.category?.includes("Music") ? Music2 : work.category?.includes("Video") || work.category?.includes("Film") ? Video : Image;
+  return <div className="work-row"><div className="work-type"><Icon icon={I} size={20}/></div><div className="work-main"><strong>{work.title}</strong><span>{work.category} · {work.reference}</span></div><span className={`status ${work.status?.toLowerCase().replaceAll(" ","-")}`}>{work.status || "Submitted"}</span><span className="work-date">{formatDate(work.createdAt)}</span><ChevronRight size={17} className="muted"/></div>;
+}
+function Empty({icon: I=FolderLock,title,text,action}) { return <div className="empty"><div className="empty-icon"><I size={25}/></div><h3>{title}</h3><p>{text}</p>{action}</div>; }
+
+function Works({works,query,setQuery,onAdd,onUpdate}) {
+  return <>
+    <PageHeading eyebrow="YOUR LIBRARY" title="My works" description="A central place for your registered creative works and contributor records." action={<button className="btn primary" onClick={onAdd}><Plus size={17}/> Add a work</button>}/>
+    <div className="toolbar"><div className="search-box"><Search size={17}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search by title, category or reference"/></div><div className="filter-label"><SlidersHorizontal size={16}/> All records</div></div>
+    {works.length ? <div className="panel"><div className="table-head"><span>WORK</span><span>REFERENCE</span><span>STATUS</span><span>DATE ADDED</span><span></span></div>{works.map(w=><div className="table-row" key={w.id}><div className="table-work"><div className="work-type mini"><Music2 size={17}/></div><div><strong>{w.title}</strong><span>{w.category}</span></div></div><span className="mono">{w.reference}</span><span className={`status ${w.status?.toLowerCase().replaceAll(" ","-")}`}>{w.status}</span><span>{formatDate(w.createdAt)}</span><button className="icon-btn" title="View document" onClick={()=>onUpdate(w.id,{status:"Under Review"})}><ChevronRight size={17}/></button></div>)}</div> : <Empty icon={FolderLock} title="No works found" text={query ? "Try another search term." : "Your registered works will appear here."} action={!query && <button className="btn primary" onClick={onAdd}><Plus size={16}/> Add a work</button>}/>}
+  </>;
+}
+
+function AddWork({onSave,onCancel}) { return <><PageHeading eyebrow="NEW REGISTRATION" title="Add a work" description="Enter the details of your creative work and its contributors."/><WorkForm onSave={onSave} onCancel={onCancel}/></>; }
+function AddWorkModal({onSave,onClose}) { return <div className="modal-backdrop"><div className="modal large"><div className="modal-head"><div><div className="eyebrow">NEW REGISTRATION</div><h2>Add a creative work</h2></div><button className="icon-btn" onClick={onClose}><X/></button></div><WorkForm onSave={onSave} onCancel={onClose}/></div></div>; }
+
+function WorkForm({onSave,onCancel}) {
+  const [title,setTitle] = useState("");
+  const [category,setCategory] = useState(CATEGORIES[0]);
+  const [description,setDescription] = useState("");
+  const [created,setCreated] = useState("");
+  const [file,setFile] = useState(null);
+  const [hash,setHash] = useState("");
+  const [hashing,setHashing] = useState(false);
+  const [contributors,setContributors] = useState([{name:"",role:"Songwriter",share:"100",email:""}]);
+  const [error,setError] = useState("");
+
+  async function chooseFile(f) {
+    setFile(f || null); setHash("");
+    if (!f) return;
+    setHashing(true);
+    try { setHash(await sha256(f)); } catch { setHash("Could not calculate hash"); }
+    setHashing(false);
+  }
+  function changeContributor(i,key,value) { setContributors(old=>old.map((c,n)=>n===i?{...c,[key]:value}:c)); }
+  function addContributor() { setContributors(old=>[...old,{name:"",role:"Other",share:"0",email:""}]); }
+  function submit(e) {
+    e.preventDefault();
+    const total = contributors.reduce((n,c)=>n+(Number(c.share)||0),0);
+    if (!title.trim()) return setError("Please enter the work title.");
+    if (contributors.some(c=>!c.name.trim())) return setError("Please enter a name for every contributor.");
+    if (contributors.some(c=>Number(c.share)<0 || Number(c.share)>100)) return setError("Ownership shares must be between 0 and 100.");
+    if (Math.abs(total-100)>0.001) return setError(`Ownership shares must total 100%. Current total: ${total}%.`);
+    const work = { id:makeId(), reference:makeId(), title:title.trim(), category, description, createdAt:new Date().toISOString(), dateCreated:created, fileName:file?.name||"", fileSize:file?.size||0, sha256:hash, status:"Submitted", contributors:contributors.map(c=>({...c,share:Number(c.share)})) };
+    onSave(work);
+  }
+  const total = contributors.reduce((n,c)=>n+(Number(c.share)||0),0);
+  return <form className="form-layout" onSubmit={submit}>
+    <div className="form-section"><div className="form-section-title"><span>01</span><div><h3>Work information</h3><p>Basic details about the work you created.</p></div></div>
+      <div className="field"><label>Title of work <b>*</b></label><input value={title} onChange={e=>setTitle(e.target.value)} placeholder="e.g. Tshagay" required/></div>
+      <div className="field-grid"><div className="field"><label>Category <b>*</b></label><select value={category} onChange={e=>setCategory(e.target.value)}>{CATEGORIES.map(c=><option key={c}>{c}</option>)}</select></div><div className="field"><label>Date created (optional)</label><input type="date" value={created} onChange={e=>setCreated(e.target.value)}/></div></div>
+      <div className="field"><label>Description</label><textarea rows="3" value={description} onChange={e=>setDescription(e.target.value)} placeholder="Briefly describe the work, its purpose or background."/></div>
+    </div>
+    <div className="form-section"><div className="form-section-title"><span>02</span><div><h3>Upload original file</h3><p>The file stays in your browser session in this demo; it is not uploaded to a secure server.</p></div></div>
+      <label className="upload-zone"><input type="file" onChange={e=>chooseFile(e.target.files?.[0])}/><CloudUpload size={27}/><strong>{file ? file.name : "Choose your original work file"}</strong><span>{file ? `${(file.size/1024/1024).toFixed(2)} MB` : "Audio, video, image, document or other file"}</span><small>Click to browse files</small></label>
+      {file && <div className="hash-box"><Fingerprint size={17}/><div><strong>{hashing?"Generating SHA-256 fingerprint…":"SHA-256 file hash"}</strong><code>{hashing?"Please wait":hash || "Unavailable"}</code></div></div>}
+    </div>
+    <div className="form-section"><div className="form-section-title"><span>03</span><div><h3>Contributors and ownership</h3><p>Add each contributor and allocate ownership shares. Shares must total 100%.</p></div></div>
+      {contributors.map((c,i)=><div className="contributor-card" key={i}><div className="contributor-top"><strong>Contributor {i+1}</strong>{contributors.length>1&&<button type="button" className="remove-btn" onClick={()=>setContributors(old=>old.filter((_,n)=>n!==i))}>Remove</button>}</div>
+        <div className="field-grid contributor-fields"><div className="field"><label>Full name <b>*</b></label><input value={c.name} onChange={e=>changeContributor(i,"name",e.target.value)} placeholder="Contributor name"/></div><div className="field"><label>Role</label><select value={c.role} onChange={e=>changeContributor(i,"role",e.target.value)}>{ROLES.map(r=><option key={r}>{r}</option>)}</select></div><div className="field"><label>Ownership share (%)</label><input type="number" min="0" max="100" step="0.1" value={c.share} onChange={e=>changeContributor(i,"share",e.target.value)}/></div><div className="field"><label>Email (optional)</label><input type="email" value={c.email} onChange={e=>changeContributor(i,"email",e.target.value)} placeholder="name@example.com"/></div></div>
+      </div>)}
+      <button type="button" className="add-contributor" onClick={addContributor}><Plus size={16}/> Add another contributor</button>
+      <div className={`share-total ${Math.abs(total-100)<0.001?"valid":"invalid"}`}><span>Total ownership allocation</span><strong>{total}% {Math.abs(total-100)<0.001?<Check size={16}/>:<AlertTriangle size={16}/>}</strong></div>
+      <div className="helper-note"><CircleHelp size={16}/> Contributor roles and legal ownership are different. Only allocate shares according to an agreed ownership arrangement. This demo records declarations but does not verify them.</div>
+    </div>
+    {error&&<div className="form-error"><AlertTriangle size={16}/>{error}</div>}
+    <div className="form-footer"><span>By submitting, you confirm that the information is accurate to the best of your knowledge.</span><div><button type="button" className="btn secondary" onClick={onCancel}>Cancel</button><button type="submit" className="btn primary"><Check size={16}/> Save registration</button></div></div>
+  </form>;
+}
+
+function Guardian({works,alerts,onAddAlert}) {
+  const [workId,setWorkId]=useState(works[0]?.id||"");
+  const [platform,setPlatform]=useState("Instagram");
+  const [url,setUrl]=useState("");
+  const [notes,setNotes]=useState("");
+  const [error,setError]=useState("");
+  function submit(e) {
+    e.preventDefault();
+    if (!workId) return setError("Register a work before submitting a possible match.");
+    try { new URL(url); } catch { return setError("Enter a valid public content URL."); }
+    onAddAlert({id:makeId(),workId,platform,url,notes,createdAt:new Date().toISOString(),status:"Submitted for review"});
+    setUrl("");setNotes("");setError("");
+  }
+  return <>
+    <PageHeading eyebrow="CONTENT MONITORING" title="IP Guardian" description="Keep track of potential unauthorised uses of your creative work."/>
+    <div className="guardian-banner"><div className="guardian-symbol"><ShieldCheck size={36}/></div><div><div className="banner-kicker">IP GUARDIAN · EARLY ACCESS</div><h2>Your work deserves to be recognised.</h2><p>In this starter website, you can submit a public content link for manual review. Automatic Instagram, TikTok and other platform scanning is not connected.</p></div><span className="integration-status">Integrations pending</span></div>
+    <div className="integration-grid">{["Instagram","Facebook","YouTube","TikTok","SoundCloud"].map((p,i)=><div className="integration-card" key={p}><div className="platform-icon">{p==="YouTube"?<Video/>:p==="SoundCloud"?<Activity/>:<Globe2/>}</div><div><strong>{p}</strong><span>Connection not configured</span></div><badge className="pending-pill">Pending</badge></div>)}</div>
+    <div className="guardian-columns"><div className="panel form-panel"><div className="panel-title"><div><h3>Submit a possible match</h3><p>Paste a public post or video URL you want to review.</p></div><Link2 size={19}/></div>
+      <form onSubmit={submit}><div className="field"><label>Your registered work</label><select value={workId} onChange={e=>setWorkId(e.target.value)}>{works.length?works.map(w=><option value={w.id} key={w.id}>{w.title}</option>):<option value="">No registered works</option>}</select></div>
+        <div className="field"><label>Platform</label><select value={platform} onChange={e=>setPlatform(e.target.value)}>{["Instagram","Facebook","YouTube","TikTok","SoundCloud","Other website"].map(p=><option key={p}>{p}</option>)}</select></div>
+        <div className="field"><label>Public content URL</label><input type="url" value={url} onChange={e=>setUrl(e.target.value)} placeholder="https://www.instagram.com/reel/..." required/></div>
+        <div className="field"><label>Additional information (optional)</label><textarea rows="3" value={notes} onChange={e=>setNotes(e.target.value)} placeholder="Where does your song appear? Add timestamps if known."/></div>
+        {error&&<div className="form-error">{error}</div>}<button className="btn primary" type="submit" disabled={!works.length}><Plus size={16}/> Submit for review</button>
+      </form>
+    </div><div className="panel guardian-info"><div className="panel-title"><div><h3>How detection will work</h3><p>Planned monitoring workflow.</p></div><Fingerprint size={19}/></div>
+      {[["01","Register","Create a digital fingerprint from your original audio or media."],["02","Monitor","Authorised platform integrations and licensed services look for matches."],["03","Compare","The matching engine checks partial audio, images, video frames or text."],["04","Review","You inspect the evidence before deciding whether to take action."]].map(([n,t,d])=><div className="step-row" key={n}><span>{n}</span><div><strong>{t}</strong><p>{d}</p></div></div>)}
+      <div className="helper-note"><AlertTriangle size={16}/> A SHA-256 hash only detects identical files. Audio recognition requires a separate audio fingerprinting service. A match is not a legal finding of infringement.</div>
+    </div></div>
+    <div className="section-row"><div><h2>Submitted links</h2><p>Links you have submitted for follow-up.</p></div></div>
+    {alerts.length?<div className="panel">{alerts.map(a=><div className="alert-row" key={a.id}><div className="alert-icon"><Link2 size={18}/></div><div className="alert-main"><strong>{works.find(w=>w.id===a.workId)?.title||"Unknown work"} · {a.platform}</strong><a href={a.url} target="_blank" rel="noreferrer">{a.url}</a><span>{formatDate(a.createdAt)} · {a.status}</span></div><badge className="pending-pill">Manual review</badge></div>)}</div>:<Empty icon={ShieldCheck} title="No submitted links yet" text="Possible matches you submit will be listed here."/>}
+  </>;
+}
+
+function Documents({works}) {
+  function printRecord(w) {
+    const contributors=w.contributors.map(c=>`<tr><td>${escapeHtml(c.name)}</td><td>${escapeHtml(c.role)}</td><td>${c.share}%</td></tr>`).join("");
+    const html=`<!doctype html><html><head><meta charset="utf-8"><title>IP Vault Ownership Record</title><style>body{font:14px Arial,sans-serif;color:#172b25;margin:48px;line-height:1.5}header{text-align:center;border-bottom:3px solid #214f40;padding-bottom:20px}h1{font-size:24px}h2{font-size:16px;margin-top:28px}table{width:100%;border-collapse:collapse}td,th{padding:10px;border:1px solid #ccd7d1;text-align:left}.notice{margin-top:30px;padding:14px;background:#f3f6f4;border:1px solid #ccd7d1;font-size:12px}.ref{font-family:monospace}</style></head><body><header><h1>IP VAULT BHUTAN</h1><p>INTELLECTUAL PROPERTY REGISTRATION AND OWNERSHIP RECORD</p></header><h2>Work details</h2><p><b>Title:</b> ${escapeHtml(w.title)}</p><p><b>Category:</b> ${escapeHtml(w.category)}</p><p><b>Reference:</b> <span class="ref">${escapeHtml(w.reference)}</span></p><p><b>Date recorded:</b> ${formatDate(w.createdAt)}</p><p><b>Description:</b> ${escapeHtml(w.description||"Not provided")}</p><h2>Contributors and declared ownership</h2><table><tr><th>Name</th><th>Role</th><th>Declared share</th></tr>${contributors}</table><h2>Digital file information</h2><p><b>File:</b> ${escapeHtml(w.fileName||"No file attached")}</p><p><b>SHA-256:</b> <span class="ref">${escapeHtml(w.sha256||"Not generated")}</span></p><div class="notice"><b>Important notice:</b> This document is a record of information submitted by the user to the IP Vault demo website. It is not an official government registration, copyright certificate, legal opinion or conclusive proof of ownership. IP Vault has not verified the declarations or contributor consent. Do not use government logos or imply government endorsement without written permission.</div><p style="margin-top:40px">Generated by IP Vault Bhutan · ${new Date().toLocaleString()}</p></body></html>`;
+    const blob=new Blob([html],{type:"text/html"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=`${w.reference}-ownership-record.html`;a.click();URL.revokeObjectURL(a.href);
+  }
+  return <><PageHeading eyebrow="DOCUMENT CENTRE" title="Ownership records" description="Generate a printable record from the information you submitted."/>
+    {works.length?<div className="document-grid">{works.map(w=><div className="document-card" key={w.id}><div className="doc-preview"><div className="doc-logo"><ShieldCheck size={23}/><strong>IP VAULT BHUTAN</strong></div><div className="doc-lines"><i/><i/><i/><i/></div><div className="doc-stamp">RECORD</div></div><div className="doc-info"><strong>{w.title}</strong><span>{w.reference}</span><p>Registration and ownership record · {formatDate(w.createdAt)}</p><button className="btn secondary full" onClick={()=>printRecord(w)}><ArrowDownToLine size={16}/> Generate record</button></div></div>)}</div>:<Empty icon={FileText} title="No documents yet" text="Add a work first. Its ownership record will appear here."/>}
+    <div className="notice"><AlertTriangle size={18}/><div><strong>About this document</strong><p>The generated record is issued by this demo platform only. Do not add the DoMCIIP logo or describe it as a government certificate unless formal written authorisation has been obtained.</p></div></div>
+  </>;
+}
+function escapeHtml(s) { return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function SettingsPage({onClear}) {
+  return <><PageHeading eyebrow="PREFERENCES" title="Settings" description="Manage this demo workspace and understand its current limitations."/>
+    <div className="settings-list"><div className="settings-item"><div className="settings-icon"><Users/></div><div><strong>Account and profile</strong><p>Authentication is not enabled in this GitHub Pages demo.</p></div><badge className="pending-pill">Not configured</badge></div><div className="settings-item"><div className="settings-icon"><LockKeyhole/></div><div><strong>Data storage</strong><p>Records are stored in your browser's local storage on this device.</p></div><badge className="pending-pill">Local only</badge></div><div className="settings-item"><div className="settings-icon"><Globe2/></div><div><strong>Platform integrations</strong><p>Instagram, Meta, YouTube, TikTok and SoundCloud connectors are not connected.</p></div><badge className="pending-pill">Pending</badge></div><div className="settings-item"><div className="settings-icon"><ClipboardList/></div><div><strong>Clear demo data</strong><p>Remove all works and submitted links saved in this browser.</p></div><button className="btn danger" onClick={onClear}>Clear data</button></div></div>
+    <div className="notice"><CircleHelp size={18}/><div><strong>Before launching publicly</strong><p>Connect a secure backend, user authentication, private file storage, database backups, contributor consent, privacy terms and authorised monitoring services. Never store private API keys in frontend code.</p></div></div>
+  </>;
+}
+
+createRoot(document.getElementById("root")).render(<App/>);
